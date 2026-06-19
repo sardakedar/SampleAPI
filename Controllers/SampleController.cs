@@ -12,7 +12,7 @@ namespace SampleAPI.Controllers
         {
             // Enforces plain text without any JSON wrappers
            // Response.Headers.Append("Access-Control-Allow-Origin", "*");
-            return Content("hello World", "text/plain");
+            return Content("Hello World", "text/plain");
         }
 
         [HttpGet("v1",Name = "Hello")]
@@ -20,7 +20,7 @@ namespace SampleAPI.Controllers
         {
            // Response.Headers.Append("Access-Control-Allow-Origin", "*");
             // Enforces plain text without any JSON wrappers
-            return Content("hello World1", "text/plain");
+            return Content("Hello World1", "text/plain");
         }
     }
 }
